@@ -1,6 +1,6 @@
 # 일체형 의상 자동 분리 + 옷감 물리
 
-[English](README.md) · [웹 데모](https://YOUR-ACCOUNT.github.io/YOUR-REPO/)
+[English](README.md) · [Live web demo](https://marohan.github.io/Cloth-Split/)
 
 옷과 몸이 붙은 리깅된 휴머노이드(T/A포즈)에서 헐렁한 옷을 찾아 분리하고, 가려진 신체를 가상 인체(Anny)로 메운 뒤 옷감 시뮬레이션을 겁니다. 분리한 모델은 GLB·FBX로 내보내 게임 엔진이나 DCC에서 이어서 쓸 수 있습니다.
 
