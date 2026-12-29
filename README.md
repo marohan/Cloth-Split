@@ -1,6 +1,6 @@
 # Cloth Split
 
-[한국어](README.ko.md) · [Live web demo](https://YOUR-ACCOUNT.github.io/YOUR-REPO/)
+[한국어](README.ko.md) · [Live web demo](https://marohan.github.io/Cloth-Split/)
 
 Turn a one-piece rigged character into a body plus real, simulated clothing.
 
