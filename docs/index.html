@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>옷감 분리 도구</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <h1>옷감 분리 도구</h1>
+  <label class="proj">작업 <select id="project" aria-label="작업 선택"></select></label>
+  <label class="btn">모델 불러오기<input id="file" type="file" accept=".glb,.fbx,.blend" hidden></label>
+  <span class="grow"></span>
+  <span id="msg" role="status"></span>
+  <select id="lang" aria-label="Language / 언어"><option value="ko">한국어</option><option value="en">English</option></select>
+</header>
+<main>
+  <aside>
+    <nav id="tabs" role="tablist"></nav>
+    <div id="panel"></div>
+    <footer id="run"></footer>
+  </aside>
+  <section id="stage">
+    <canvas id="gl" aria-label="3D 보기"></canvas>
+    <div id="views" role="toolbar" aria-label="보기 전환"></div>
+    <div id="legend"></div>
+    <div id="brush" hidden></div>
+    <div id="player" hidden><button id="play">재생</button><input id="frame" type="range" min="0" value="0" aria-label="프레임"><output id="fno"></output><label class="small"><input id="tint" type="checkbox"> 부분 색</label></div>
+    <div id="empty"><p>리깅된 A포즈 또는 T포즈 모델을 여기에 끌어다 놓으세요</p><p class="dim">.glb, .fbx, .blend</p></div>
+    <details id="logbox"><summary>실행 기록</summary><pre id="log"></pre></details>
+  </section>
+</main>
+<script src="i18n.js"></script><script src="viewer.js"></script><script src="demo.js"></script><script src="app.js"></script>
+</body></html>
